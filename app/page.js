@@ -240,15 +240,19 @@ export default function Home() {
           </div>
         </div>
       </section>
-      {/* Final CTA Section */}
-      <section className="section-padding" style={{ backgroundColor: "var(--cbr-forest-dark)", color: "white", textAlign: "center" }}>
+      {/* Final CTA Section - Premium Redesign */}
+      <section className={styles.finalCtaSection}>
+        <div className={styles.finalCtaBg}></div>
+        <div className={styles.finalCtaOverlay}></div>
         <div className="container">
-          <div className="animate-fade-up">
-            <h2 className="text-white" style={{ marginBottom: "1.5rem" }}>Prêt à transformer votre gestion forestière ?</h2>
-            <p style={{ maxWidth: "700px", margin: "0 auto 2.5rem", color: "rgba(255,255,255,0.8)" }}>
+          <div className={`${styles.finalCtaCard} animate-fade-up`}>
+            <h2>Prêt à transformer votre<br/> <span className="text-gold">gestion forestière ?</span></h2>
+            <p>
               Nos experts sont à votre disposition pour vous accompagner dans vos projets de certification, d'études techniques ou de formation.
             </p>
-            <Link href="/contact" className="btn btn-gold">Démarrer une collaboration</Link>
+            <Link href="/contact" className="btn btn-gold" style={{ padding: "20px 50px", fontSize: "1.2rem" }}>
+              Démarrer une collaboration
+            </Link>
           </div>
         </div>
       </section>

@@ -488,3 +488,73 @@
     grid-row: span 1;
   }
 }
+
+.finalCtaSection {
+  position: relative;
+  padding: 8rem 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.finalCtaBg {
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: url('/4.jpeg') no-repeat center center;
+  background-size: cover;
+  transform: scale(1.05);
+  transition: transform 1s ease;
+  z-index: 1;
+}
+
+.finalCtaOverlay {
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: linear-gradient(135deg, rgba(0, 48, 24, 0.9) 0%, rgba(0, 0, 0, 0.7) 100%);
+  z-index: 2;
+}
+
+.finalCtaCard {
+  position: relative;
+  z-index: 3;
+  width: 100%;
+  max-width: 1000px;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 40px;
+  padding: 5rem;
+  text-align: center;
+  box-shadow: 0 40px 100px rgba(0, 0, 0, 0.4);
+}
+
+.finalCtaCard h2 {
+  font-size: 3.5rem;
+  margin-bottom: 1.5rem;
+  line-height: 1.1;
+  color: white;
+}
+
+.finalCtaCard p {
+  font-size: 1.2rem;
+  color: rgba(255, 255, 255, 0.8);
+  max-width: 700px;
+  margin: 0 auto 3rem;
+}
+
+.finalCtaSection:hover .finalCtaBg {
+  transform: scale(1.1);
+}
+
+@media (max-width: 768px) {
+  .finalCtaCard {
+    padding: 3rem 2rem;
+    border-radius: 30px;
+    margin: 0 1rem;
+  }
+  .finalCtaCard h2 {
+    font-size: 2.2rem;
+  }
+}
